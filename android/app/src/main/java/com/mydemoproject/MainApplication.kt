@@ -1,4 +1,4 @@
-package com.mydemoproject
+package com.RandomUserDirectory
 
 import android.app.Application
 import com.facebook.react.PackageList
