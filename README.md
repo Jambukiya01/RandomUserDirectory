@@ -47,3 +47,19 @@ A simple **React Native CLI** app that demonstrates a real-world user directory 
 ---
 
 ## 📂 Project Structure
+/src
+├─ /Components
+│ ├─ SearchBar.tsx
+│ └─ UserCard.tsx
+├─ /Model
+│ └─ UserModel.ts
+├─ /Screens
+│ ├─ Home.tsx
+│ ├─ Profile.tsx
+│ ├─ ProfileDetail.tsx
+│ └─ SavedUsers.tsx
+├─ /Navigation
+│ ├─ Navigation.ts # navigationRef + helper functions
+│ └─ StackNavigationRoutes.tsx
+└─ /Storage
+└─ sessionSlice.ts
